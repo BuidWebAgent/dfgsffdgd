@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الكتيب - كومبافِت</title>
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../../mobile.css" media="only screen and (max-width: 768px)" />
+</head>
+<body>
+
+  <div class="logo">
+    <a href="../../index.html">
+      <img src="../../../assets/logo.png" alt="شعار كومبافِت" />
+    </a>
+  </div>
+
+  <header>
+  <div class="top-controls">
+    <a href="../../../combafit-en/pages/Sub_Pages/pakages.html" class="lang-toggle">En</a>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+
+  <nav id="mainNav" class="main-nav">
+    <ul class="menu">
+      <li><a href="../../index.html">الرئيسية</a></li>
+      <li><a href="../../pages/FAQ.html">الأسئلة الشائعة</a></li>
+      <li><a href="../../pages/Services.html">الخدمات</a></li>
+      <li><a href="../../pages/Equipments.html">المعدات</a></li>
+    </ul>
+  </nav>
+
+  <div id="menuOverlay" class="menu-overlay" onclick="closeMenu()"></div>
+</header>
+
+  <section class="content_Services">
+    <div class="boxes">
+      <h2>🎁 معاينة مجانية</h2>
+      <p>حمّل نسخة تجريبية لتتعرف على محتوى الكتيب.</p>
+      <a href="../../../downloads/sample-booklet.pdf" download>📥 تحميل ملف PDF تجريبي</a>
+    </div>
+  </section>
+
+  <section class="content_Services">
+    <div class="boxes">
+      <h2>💳 شراء الكتيب الكامل</h2>
+      <p>ادعم عملي — ادفع بأمان عبر PayPal واستلم الكتيب عبر البريد الإلكتروني.</p>
+      <a href="https://www.paypal.me/YourUsername" target="_blank">
+        <button>اشترِ الآن</button>
+      </a>
+    </div>
+  </section>
+
+  <section class="content_Services">
+    <div class="boxes">
+      <h2>نموذج الطلب</h2>
+      <p>أدخل اسمك وبريدك الإلكتروني للحصول على نسخة يدوياً.</p>
+
+      <form id="contactForm">
+        <input type="text" name="name" placeholder=" اسمك" required>
+        <input type="email" name="email" placeholder=" بريدك الإلكتروني" required>
+        <textarea name="message" placeholder=" ما الذي ترغب به؟" required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <img src="../../../assets/watermark.png" class="watermark" alt="علامة مائية كومبافِت" />
+  <img src="../../../assets/watermark2.png" class="watermark-right" alt="علامة مائية كومبافِت 2" />
+
+<footer>
+    <h2>اتصل بنا</h2>
+    <p>البريد الإلكتروني: combafit.ma@gmail.com</p>
+    <p>الهاتف: ‎+971 50 777 1452</p>
+
+    <div id="social-container"></div>
+
+    <script>
+        fetch('../../components/social-links copy.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('social-container').innerHTML = data;
+            });
+    </script>
+</footer>
+
+
+  <script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    fetch('send.php', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.text())
+    .then(data => {
+      if (data.includes('✅')) {
+        alert('✅ تم إرسال الرسالة بنجاح!');
+      } else {
+        alert('❌ فشل في إرسال الرسالة:\n' + data);
+      }
+    })
+    .catch(error => {
+      alert('❌ خطأ: ' + error);
+    });
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booklet - Combafit</title>
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../arabic.css">
+</head>
+<body>
+
+  <div class="logo">
+    <a href="../../index.html">
+      <img src="../../../assets/logo.png" alt="Combafit Logo" />
+    </a>
+  </div>
+
+  <header>
+    <nav>
+      <ul class="menu">
+        <li><a href="../../../combafit-ar/pages/Equipments.html">Ar</a></li>
+        <a>ㅤ</a>
+<li><a href="../../index.html">الرئيسية</a></li>
+<a>|</a>
+<li><a href="../../pages/Services.html">الخدمات</a></li>
+<a>|</a>
+<li><a href="../../pages/FAQ.html">الأسئلة الشائعة</a></li>
+<a>|</a>
+<li><a href="../../pages/Equipments.html">المعدات</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content"> <H1>Sorry, Nothing in Here</H1> </section>
+
+  <img src="../../../assets/watermark.png" class="watermark" alt="Combafit Watermark" />
+  <img src="../../../assets/watermark2.png" class="watermark-right" alt="Combafit Watermark 2" />
+
+<footer>
+    <h2>اتصل بنا</h2>
+    <p>البريد الإلكتروني: combafit.ma@gmail.com</p>
+    <p>الهاتف: ‎+971 50 777 1452</p>
+
+    <div id="social-container"></div>
+
+    <script>
+        fetch('../../components/social-links copy.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('social-container').innerHTML = data;
+            });
+    </script>
+</footer>
+
+</body>
+</html>

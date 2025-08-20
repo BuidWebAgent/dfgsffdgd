@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combafit</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="arabic.css">
+</head>
+<body>
+    <div class="logo">
+        <a href="index.html">
+            <img src="../assets/logo.png" alt="Combafit Logo">
+        </a>
+    </div>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul class="menu">
+                <ul class="menu">
+                <li><a href="../Combafit-en/index.html">En</a></li>
+                <a>ㅤ         ㅤ</a>
+                <li><a href="pages/FAQ.html">الأسئلة الشائعة</a></li>
+                <a>|</a>
+                <li><a href="pages/Services.html">الخدمات</a></li>
+                <a>|</a>
+                <li><a href="pages/Equipments.html">المعدات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WYdu31i7t_E?si=gC4uzt7X_jwVwCS7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </section>
+
+    <!-- Main Content -->
+    <section class="intro-section">
+        <h1>عن الكومبافت</h1>
+        <p>الكومبافيت رياضة جديدة تجمع بين عناصر الفنون القتالية واللياقة البدنية من أجل تحقيق توازن بين القوة البدنية والمهارات القتالية</p>
+                                                <br>
+                                                <br>
+        <button id="learnMore">تعلم المزيد عن الكومبافيت</button>
+    </section>
+
+<section class="gallery">
+    <div class="gallery-container">
+        <button id="prevBtn">❮</button>
+        <img src="../assets/img1.jpg" class="gallery-image" id="galleryImage">
+        <button id="nextBtn">❯</button>
+    </div>
+</section>
+
+<section id="moreInfo" class="hidden">
+    <ul><ul><h2>المزيد عن كومبافت</h2></ul></ul>
+    <section class="about-combafit">
+        <p class="left-align">كومبافت هو نظام رياضي متكامل يجمع بين تقنيات الفنون القتالية والتدريب البدني. سيكتشف الممارس أنه رياضة تساعد على تعزيز القوة، السرعة، والتحمل، مما يساعد اللاعبين على تحسين لياقتهم البدنية ومهاراتهم القتالية بشكل متوازن.</p>
+
+        <p class="left-align">كومبافت هي رياضة متعددة المهارات تحتوي على مجموعة من تمارين الفنون القتالية واللياقة البدنية. وهي تضم مجموعة من الحركات المتكاملة التي تستهدف الجسم بالكامل لتحقيق أداء حركي في جميع الاتجاهات.</p>
+
+        <p class="left-align">ما يميز رياضة كومبافت هو أنها تمنحك القدرة على ممارسة الأنشطة الرياضية المختلفة بشكل أفضل، كما أنها تساعد الجسم على تحمل التدريبات في مختلف الرياضات والتخصصات القتالية.</p>
+
+        <p class="left-align">كومبافت هي أيضًا طريقة لمواءمة طاقة الجسم والروح. تتضمن تقنياتها الرياضية حركات تستهدف القوة البدنية والطاقة الحركية القتالية بشكل متزامن دون إيذاء الآخرين.</p>
+    </section>
+</section>
+
+
+    <img src="../assets/watermark.png" class="watermark" alt="Combafit Watermark">
+    <img src="../assets/watermark2.png" class="watermark-right" alt="Combafit Watermark 2">
+
+
+<footer>
+    <h2>اتصل بنا</h2>
+    <p>البريد الإلكتروني: combafit.ma@gmail.com</p>
+    <p>الهاتف: ‎+971 50 777 1452</p>
+
+    <div id="social-container"></div>
+
+    <script>
+        fetch('components/social-link.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('social-container').innerHTML = data;
+            });
+    </script>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

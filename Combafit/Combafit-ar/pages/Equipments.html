@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعدات - كومبافِت</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../arabic.css">
+</head>
+<body>
+
+    <div class="logo">
+        <a href="../index.html">
+            <img src="../../assets/logo.png" alt="شعار كومبافِت">
+        </a>
+    </div>
+
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="../../combafit-en/pages/Equipments.html">En</a></li>
+                <a>ㅤ         ㅤ</a>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <a>|</a>
+                <li><a href="../pages/Services.html">الخدمات</a></li>
+                <a>|</a>
+                <li><a href="../pages/FAQ.html">الأسئلة الشائعة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="content">
+        <h1>الزي كومبافِت العسكري</h1>
+        <div class="equipment-gallery">
+            <div class="equipment-box">
+                <img src="../../assets/MO1.png" alt="الزي العسكري 1">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/MO2.png" alt="الزي العسكري 2">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/MO3.png" alt="الزي العسكري 3">
+            </div>
+        </div>
+
+        <h1>الزي كومبافِت المدني</h1>
+        <div class="equipment-gallery">
+            <div class="equipment-box">
+                <img src="../../assets/CO1.png" alt="الزي الكاجوال 1">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/CO2.png" alt="الزي الكاجوال 2">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/CO3.png" alt="الزي الكاجوال 3">
+            </div>
+        </div>
+
+        <h1>معدات كومبافِت</h1>
+        <div class="equipment-gallery">
+            <div class="equipment-box">
+                <img src="../../assets/equipment1.png" alt="المعدة 1">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/equipment2.png" alt="المعدة 2">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/equipment3.png" alt="المعدة 3">
+            </div>
+            <div class="equipment-box">
+                <img src="../../assets/equipment4.png" alt="المعدة 4">
+            </div>
+        </div>
+    </section>
+
+    <img src="../../assets/watermark.png" class="watermark" alt="علامة مائية كومبافِت">
+    <img src="../../assets/watermark2.png" class="watermark-right" alt="علامة مائية كومبافِت 2">
+
+    <footer>
+        <h2>اتصل بنا</h2>
+        <p>البريد الإلكتروني: combafit.ma@gmail.com</p>
+        <p>الهاتف: ‎+971 50 777 1452</p>
+
+        <div id="social-container"></div>
+
+        <script>
+            fetch('../components/social-links.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('social-container').innerHTML = data;
+                });
+        </script>
+    </footer>
+
+</body>
+</html>

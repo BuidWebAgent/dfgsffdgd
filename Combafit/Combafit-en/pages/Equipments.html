@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipments - Combafit</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../../mobile.css" media="only screen and (max-width: 768px)" />
+
+</head>
+<body>
+
+    <div class="logo">
+        <a href="../index.html">
+            <img src="../../assets/logo.png" alt="Combafit Logo">
+        </a>
+    </div>
+
+<header>
+  <div class="top-controls">
+    <a href="../../combafit-ar/pages/Equipments.html" class="lang-toggle">Ar</a>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+
+  <nav id="mainNav" class="main-nav">
+    <ul class="menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../pages/FAQ.html">FAQ</a></li>
+      <li><a href="../pages/Services.html">Sevices</a></li>
+    </ul>
+  </nav>
+
+  <div id="menuOverlay" class="menu-overlay" onclick="closeMenu()"></div>
+</header>
+
+    <section class="content">
+  <h1>Combafit Military Outfit</h1>
+  <div class="equipment-gallery">
+    <div class="equipment-box">
+      <img src="../../assets/MO1.png" alt="Military Outfit 1">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/MO2.png" alt="Military Outfit 2">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/MO3.png" alt="Military Outfit 3">
+    </div>
+  </div>  <h1>Combafit Casual Outfit</h1>
+  <div class="equipment-gallery">
+    <div class="equipment-box">
+      <img src="../../assets/CO1.png" alt="Casual Outfit 1">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/CO2.png" alt="Casual Outfit 2">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/CO3.png" alt="Casual Outfit 3">
+    </div>
+  </div>
+  <h1>Combafit Equipment</h1>
+  <div class="equipment-gallery">
+    <div class="equipment-box">
+      <img src="../../assets/equipment1.png" alt="Equipment 1">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/equipment2.png" alt="Equipment 2">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/equipment3.png" alt="Equipment 3">
+    </div>
+    <div class="equipment-box">
+      <img src="../../assets/equipment4.png" alt="Equipment 4">
+    </div>
+  </div>
+</section>
+
+
+    <img src="../../assets/watermark.png" class="watermark" alt="Combafit Watermark">
+    <img src="../../assets/watermark2.png" class="watermark-right" alt="Combafit Watermark 2">
+
+<footer>
+    <h2>Contact Us</h2>
+    <p>Email: info@combafit.net</p>
+    <p>Phone: +971 50 777 1452</p>
+
+    <div id="social-container"></div>
+
+    <script>
+        fetch('../components/social-links.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('social-container').innerHTML = data;
+            });
+    </script>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

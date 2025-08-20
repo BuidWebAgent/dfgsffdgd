@@ -1,0 +1,9 @@
+Combafit-Website/
+│── index.html   # Main homepage
+│── styles.css   # Styling file
+│── script.js    # JavaScript interactivity
+│── assets/      # Images, videos, and icons
+│── pages/       # Other HTML pages (About, Rules, Contact)
+│── components/  # Reusable UI elements
+│── server/      # Backend files (if needed)
+│── README.md    # Documentation

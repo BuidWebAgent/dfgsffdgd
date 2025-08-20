@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booklet - Combafit</title>
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../../mobile.css" media="only screen and (max-width: 768px)" />
+
+</head>
+<body>
+
+  <div class="logo">
+    <a href="../../index.html">
+      <img src="../../../assets/logo.png" alt="Combafit Logo" />
+    </a>
+  </div>
+
+<header>
+  <div class="top-controls">
+    <a href="../../../combafit-ar/pages/Sub_Pages/pakages.html" class="lang-toggle">Ar</a>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+
+  <nav id="mainNav" class="main-nav">
+    <ul class="menu">
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../../pages/FAQ.html">FAQ</a></li>
+      <li><a href="../../pages/Services.html">Services</a></li>
+      <li><a href="../../pages/Equipments.html">Equipments</a></li>
+    </ul>
+  </nav>
+
+  <div id="menuOverlay" class="menu-overlay" onclick="closeMenu()"></div>
+</header>
+
+  <section class="content_Services">
+    <div class="boxes">
+      <h2>🎁 Free Preview</h2>
+      <p>Download a sample to get a taste of what’s inside.</p>
+      <a href="../../../downloads/sample-booklet.pdf" download>📥 Download Preview PDF</a>
+    </div>
+  </section>
+
+  <section class="content_Services">
+    <div class="boxes">
+      <h2>💳 Buy the Full Booklet</h2>
+      <p>Support my work — pay securely via PayPal and receive it by email.</p>
+      <a href="https://www.paypal.me/YourUsername" target="_blank">
+        <button>Buy Now</button>
+      </a>
+    </div>
+  </section>
+
+<section class="content_Services">
+  <div class="boxes">
+    <h2>Order Form</h2>
+    <p>Submit your name and email to get your copy manually.</p>
+
+<form id="contactForm">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="What do you want?" required></textarea>
+  <button type="submit">Send</button>
+</form>
+
+
+  </div>
+</section>
+
+
+  <img src="../../../assets/watermark.png" class="watermark" alt="Combafit Watermark" />
+  <img src="../../../assets/watermark2.png" class="watermark-right" alt="Combafit Watermark 2" />
+
+  <footer>
+    <h2>Contact Us</h2>
+    <p>Email: info@combafit.net</p>
+    <p>Phone: +971 50 777 1452</p>
+    <div id="social-container"></div>
+
+    <script>
+      fetch('../../components/social-links copy.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('social-container').innerHTML = data;
+        });
+    </script>
+  </footer>
+
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault(); // Prevent default form submission
+
+  const formData = new FormData(this);
+
+  fetch('send.php', {
+    method: 'POST',
+    body: formData
+  })
+  .then(response => response.text())
+  .then(data => {
+    if (data.includes('✅')) {
+      alert('✅ Message sent successfully!');
+    } else {
+      alert('❌ Failed to send message:\n' + data);
+    }
+  })
+  .catch(error => {
+    alert('❌ Error: ' + error);
+  });
+});
+</script>
+<script src="../../script.js"></script>
+</body>
+</html>

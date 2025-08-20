@@ -1,0 +1,592 @@
+body {
+    direction: rtl;
+    font-family: "Times New Roman", Times, serif;
+    background-color: #0a0a0a;
+    color: gold;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures full height */
+    margin: 0;
+    padding-top: 50px;
+}
+
+header {
+    direction: rtl;
+    position: fixed; /* Keeps the header fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #0a0a0a; /* Solid black */
+    z-index: 1000; /* Ensures it's always on top */
+    padding: 1px 0;
+}
+
+.content {
+    flex: 1; /* Pushes the footer down */
+    margin-top: 100px; /* Adds space below the fixed header */
+}
+
+@media (min-width: 769px) {
+    .logo {
+    position: fixed;
+    top: 20px; /* Moves it slightly above the header */
+    right: 20px; /* Aligns to the left */
+    z-index: 1002; /* Ensures it's above the header */
+}
+
+.logo img {
+    height: 80px;
+}
+}
+
+nav {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding-left: 20px;
+    background: rgba(0, 0, 0, 0);
+}
+
+.menu {
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu li a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.menu li a:hover {
+    color: #cfb000;
+    text-shadow: 0px 0px 5px #ffcc00;
+    transform: scale(1.2);
+}
+
+.menu a {
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 10px;
+}
+
+/* Add spacing between Learn More and Gallery */
+section {
+    margin-top: 20px; /* Adjusted margin to ensure content starts below header */
+    padding: 20px;
+}
+
+.gallery-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Adds spacing between image and buttons */
+    width: 80%;
+    margin: auto;
+}
+
+/* Limit Image Size */
+.gallery-image {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid gold;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Center Navigation Buttons */
+.gallery-controls button {
+    position: absolute;
+    font-size: 24px;
+    padding: 10px 20px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Move Buttons Closer to Image */
+#prevBtn {
+    left: 10px;
+}
+
+#nextBtn {
+    right: 10px;
+}
+
+.watermark {
+    position: fixed;
+    right: 10px; /* Keep it on the right */
+    bottom: 165px;
+    opacity: 0.5; /* Reduce visibility */
+    width: 500px; /* Adjust size */
+    height: auto;
+    z-index: -1; /* Push it behind the gallery */
+    pointer-events: none; /* Prevent interaction */
+}
+
+
+/* Button Styling */
+button {
+    padding: 5px 8px;
+    font-size: 18px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    background: #ffcc00;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: rgb(0, 0, 0);
+    color: gold;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    text-align: right;
+    padding-right: 30px;
+}
+
+html, body {
+    overflow-x: hidden; /* Prevent horizontal scroll */
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px; /* Adjust width */
+    border-radius: 10px; /* Make the edges more rounded */
+}
+
+/* Scrollbar Track */
+::-webkit-scrollbar-track {
+    background: black; /* Matches the site theme */
+    border-radius: 10px;
+}
+
+/* Scrollbar Thumb */
+::-webkit-scrollbar-thumb {
+    background: gold; /* Gold color */
+    border-radius: 10px;
+    transition: 0.3s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ffd700; /* Brighter gold on hover */
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        overflow: hidden; /* Prevents unintended scrolling */
+    }
+
+    .gallery-image {
+    width: 330px; /* Ensure consistent size */
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid gold; /* Adjust thickness */
+    border-radius: 15px; /* Make edges slightly rounded */
+    transition: 0.3s ease-in-out; /* Smooth effect */
+}
+
+    /* Hide navigation buttons on mobile */
+    #prevBtn, #nextBtn {
+        display: none;
+    }
+}
+
+.intro-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%; /* Adjust width */
+    margin: auto;
+    padding: 40px; /* Adjustable padding */
+    min-height: 300px; /* Set an adjustable height */
+}
+
+/* Adjust spacing from top */
+.intro-section {
+    margin-top: 70px; /* Modify to control distance from the top */
+}
+
+/* Allow more control over paragraph spacing */
+.intro-section p {
+    margin-bottom: 7px; /* Adjustable spacing between paragraphs */
+    font-size: 18px; /* Maintain readability */
+}
+
+.social-links {
+    display: flex;
+    justify-content: right;
+    gap: 15px; /* Space between icons */
+    margin-top: 10px;
+}
+
+.social-links a img {
+    width: 40px; /* Adjust size */
+    height: auto;
+    transition: 0.3s ease-in-out;
+}
+
+.social-links a:hover img {
+    transform: scale(1.1); /* Slight enlargement on hover */
+}
+
+.hidden {
+    display: none;
+    
+}
+ul ul h2 {
+    color: gold; /* Heading remains gold */
+    text-align: center;
+    padding-right:40px;
+    
+}
+
+.left-align {
+    text-align: right; /* Aligns text to the left */
+    margin-bottom: 15px; /* Adds spacing between paragraphs */
+    line-height: 1.6; /* Improves readability */
+}
+
+.about-combafit {
+    width: 60%; /* Adjusts section width */
+    margin: 30px auto; /* Centers the section */
+    padding: 20px; /* Adds internal spacing */
+}
+
+.watermark-right {
+    position: fixed;
+    left: 30px; /* Align to the right */
+    bottom: 165px; /* Same height as the first watermark */
+    opacity: 0.2; /* Reduce visibility */
+    width: 100px; /* Adjust size */
+    height: auto;
+    z-index: -1; /* Push it behind the gallery */
+    pointer-events: none; /* Prevent interaction */
+}
+
+h1 {
+    color: gold; /* Keep the heading color unchanged */
+    text-align: right;
+}
+
+h2 {
+    color: gold; /* Heading remains gold */
+    text-align: right;
+}
+
+p {
+    color: #cfb000; /* Off-gold for subtext */
+    line-height: 1.0; /* Improves readability */
+    text-align: right;
+}
+.content_Services {
+    width: 60%; /* Ensures uniform width */
+    margin: auto; /* Centers the section */
+    margin-left: 30%;
+    padding: 20px; /* Adds spacing */
+}
+
+.video-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+}
+
+.content_Services {
+    display: flex;
+    justify-content: center; /* Centers the boxes */
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%; /* Adjusts width to ensure equal margins */
+}
+
+.content_Services .box button {
+    width: 421.23px;
+    padding: 12px 20px;
+    font-size: 18px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+.box {
+    background: rgba(255, 215, 0, 0.15);
+    border: 3px solid gold;
+    padding: 40px;
+    min-width: 481.23px; /* Prevents shrinking */
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(255, 215, 0, 0.5);
+    transition: 0.3s ease-in-out;
+}
+
+.box a {
+    font-size: 24px;
+    font-weight: bold;
+    color: gold;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.box button {
+    padding: 12px 20px;
+    font-size: 18px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.box button:hover {
+    background: #ffcc00;
+    transform: scale(1.05);
+}
+
+
+/* Ensure proper responsiveness */
+@media (max-width: 768px) {
+    .content_Services {
+        flex-direction: column; /* Stacks boxes */
+        align-items: center;
+    }
+
+    .box {
+        width: 90%;
+    }
+}
+.box-image {
+    width: 421.23px;
+    height: 500px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 2px solid gold;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .boxes{
+    margin-top: 24px;
+  }
+}
+
+.boxes {
+    background: rgba(255, 215, 0, 0.15);
+    border: 3px solid gold;
+    padding: 40px;
+    width: 400px; /* Prevents shrinking */
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(255, 215, 0, 0.5);
+    transition: 0.3s ease-in-out;
+}
+
+.boxes a {
+    font-size: 24px;
+    font-weight: bold;
+    color: gold;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Container Box Styling */
+@media (min-width: 769px) {
+  .content_Services .boxes {
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: -20px auto;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+}
+@media (max-width: 768px) {
+  .content_Services .boxes {
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 0px auto;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+}
+
+/* Heading */
+.content_Services .boxes h2 {
+  font-size: 26px;
+  color: #ffd700;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.content_Services .boxes p {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Form Inputs */
+.content_Services input[type="text"],
+.content_Services input[type="email"],
+.content_Services textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: #222;
+  border: 1px solid #ffd700;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Placeholder Styling */
+.content_Services input::placeholder,
+.content_Services textarea::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+/* Submit Button */
+.content_Services button {
+  background-color: #ffd700;
+  color: #000;
+  font-weight: bold;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.content_Services button:hover {
+  background-color: #e6c200;
+}
+
+* {
+  box-sizing: border-box;
+}
+.boxes#contact input[type="text"],
+.boxes#contact textarea {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+.boxes#contact {
+  overflow: hidden;
+}
+@media (max-width: 480px) {
+  .boxes#contact input[type="text"],
+  .box#contact textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .boxes#contact {
+    padding: 20px;
+  }
+}
+.boxes#contact input,
+.boxes#contact textarea {
+  direction: rtl; /* Or ltr depending on context */
+}
+
+textarea[name="message"] {
+  width: 100%;
+  max-width: 100%;
+  height: 120px; /* You can tweak this based on your preferred fixed height */
+  resize: none;  /* Prevents manual resizing */
+  padding: 12px;
+  color: #FFD700;
+  border: 1px solid #FFD700;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.equipment-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 0;
+}
+
+.equipment-box {
+  background-color: #111;
+  border: 2px solid gold;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+  transition: transform 0.3s ease-in-out;
+}
+
+.equipment-box:hover {
+  transform: scale(1.05);
+}
+
+.equipment-box img {
+  width: 296px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Responsive for tablets and phones */
+@media (max-width: 1024px) {
+  .equipment-box {
+    width: calc(33.33% - 20px); /* 3 per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .equipment-box {
+    width: calc(50% - 20px); /* 2 per row */
+  }
+}
+
+@media (max-width: 480px) {
+  .equipment-box {
+    width: 100%; /* 1 per row */
+  }
+}

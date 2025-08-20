@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combafit</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../mobile.css" media="only screen and (max-width: 768px)" />
+</head>
+<body>
+  <div class="logo">
+    <a href="index.html">
+      <img src="../assets/logo.png" alt="Combafit Logo" />
+    </a>
+  </div>
+
+  <header>
+  <div class="top-controls">
+    <a href="../combafit-ar/index.html" class="lang-toggle">Ar</a>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+
+  <nav id="mainNav" class="main-nav">
+    <ul class="menu">
+      <li><a href="pages/FAQ.html">FAQ</a></li>
+      <li><a href="pages/Services.html">Services</a></li>
+      <li><a href="pages/Equipments.html">Equipments</a></li>
+    </ul>
+  </nav>
+
+  <div id="menuOverlay" class="menu-overlay" onclick="closeMenu()"></div>
+</header>
+
+
+  <section class="video-container">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/gcK002xTN2Y?si=UUEii-B3tMsMxXLO" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+  </section>
+
+  <section class="intro-section">
+    <h1>About Combafit</h1>
+    <p>Combafit is a new sport that combines elements of Martial Arts and Physical Fitness aiming to achieve a balance between physical strength and combat skills</p>
+    <br><br>
+    <button id="learnMore">Learn More about Combafit</button>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery-container">
+      <button id="prevBtn">❮</button>
+      <img src="../assets/img1.jpg" class="gallery-image" id="galleryImage" />
+      <button id="nextBtn">❯</button>
+    </div>
+  </section>
+
+  <section id="moreInfo" class="hidden">
+    <h2>More About Combafit</h2>
+    <section class="about-combafit">
+      <p class="left-align">COMBAFIT is an integrated sports system that combines martial arts techniques and fitness training...</p>
+      <p class="left-align">COMBAFIT is a multi-skill sport that contains a range of martial arts and fitness exercises...</p>
+      <p class="left-align">Also, what distinguishes COMBAFIT is that it gives you the ability to do various sports activities better...</p>
+      <p class="left-align">COMBAFIT, then, is a way of aligning the energy of body and spirit...</p>
+    </section>
+  </section>
+
+  <img src="../assets/watermark.png" class="watermark" alt="Combafit Watermark" />
+  <img src="../assets/watermark2.png" class="watermark-right" alt="Combafit Watermark 2" />
+
+  <footer>
+    <h2>Contact Us</h2>
+    <p>Email: info@combafit.net</p>
+    <p>Phone: +971 50 777 1452</p>
+    <div id="social-container"></div>
+    <script>
+      fetch('components/social-link.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('social-container').innerHTML = data;
+        });
+    </script>
+  </footer>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>

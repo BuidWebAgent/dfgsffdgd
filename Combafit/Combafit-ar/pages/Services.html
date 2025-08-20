@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - كومبافِت</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../arabic.css">
+</head>
+<body>
+
+    <div class="logo">
+        <a href="../index.html">
+            <img src="../../assets/logo.png" alt="شعار كومبافِت">
+        </a>
+    </div>
+
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="../../combafit-en/pages/Services.html">En</a></li>
+                <a>ㅤ         ㅤ</a>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <a>|</a>
+                <li><a href="../pages/FAQ.html">الأسئلة الشائعة</a></li>
+                <a>|</a>
+                <li><a href="../pages/Equipments.html">المعدات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="content_Services">
+    <div class="box">
+        <a href="Sub_Pages/Pakages.html">كتيب كومبافِت</a>
+        <img src="../../assets/packages-image1.jpg" alt="صورة الكتيب" class="box-image">
+        <button onclick="window.location.href='Sub_Pages/Pakages.html'">المزيد</button>
+    </div>
+
+    <div class="box">
+        <a href="Sub_Pages/CTR.html">الدورات / كن مدربًا في كومبافِت</a>
+        <img src="../../assets/packages-image3.jpg" alt="صورة المدرب" class="box-image">
+        <button onclick="window.location.href='Sub_Pages/CTR.html'">المزيد</button>
+    </div>
+</section>
+
+
+
+    <img src="../../assets/watermark.png" class="watermark" alt="علامة مائية كومبافِت">
+    <img src="../../assets/watermark2.png" class="watermark-right" alt="علامة مائية كومبافِت 2">
+
+<footer>
+    <h2>اتصل بنا</h2>
+    <p>البريد الإلكتروني: combafit.ma@gmail.com</p>
+    <p>الهاتف: ‎+971 50 777 1452</p>
+
+    <div id="social-container"></div>
+
+    <script>
+        fetch('../components/social-links.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('social-container').innerHTML = data;
+            });
+    </script>
+</footer>
+
+</body>
+</html>
